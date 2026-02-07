@@ -1,0 +1,222 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|d:\\kurs3\\\u043E\u043E\u0440\\laba3\\laba3\\datastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|solutionrelative:laba3\\datastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|d:\\kurs3\\\u043E\u043E\u0440\\laba3\\laba3\\seecalendar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|solutionrelative:laba3\\seecalendar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|d:\\kurs3\\\u043E\u043E\u0440\\laba3\\laba3\\addeventform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|solutionrelative:laba3\\addeventform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|d:\\kurs3\\\u043E\u043E\u0440\\laba3\\laba3\\editeventform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|solutionrelative:laba3\\editeventform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|d:\\kurs3\\\u043E\u043E\u0440\\laba3\\laba3\\searchform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|solutionrelative:laba3\\searchform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\editeventform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|solutionrelative:laba3\\editeventform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\seecalendar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|solutionrelative:laba3\\seecalendar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|d:\\kurs3\\\u043E\u043E\u0440\\laba3\\laba3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|solutionrelative:laba3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\addeventform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|solutionrelative:laba3\\addeventform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|d:\\kurs3\\\u043E\u043E\u0440\\laba3\\laba3\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|solutionrelative:laba3\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\searchform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E504FA10-51D8-4B0B-9E5C-18F090E1632B}|laba3\\laba3.csproj|solutionrelative:laba3\\searchform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Event.cs",
+              "DocumentMoniker": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\Event.cs",
+              "RelativeDocumentMoniker": "laba3\\Event.cs",
+              "ToolTip": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\Event.cs",
+              "RelativeToolTip": "laba3\\Event.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T11:12:26.947Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditEventForm.cs",
+              "DocumentMoniker": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\EditEventForm.cs",
+              "RelativeDocumentMoniker": "laba3\\EditEventForm.cs",
+              "ToolTip": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\EditEventForm.cs",
+              "RelativeToolTip": "laba3\\EditEventForm.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAowO8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T20:07:05.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EditEventForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\EditEventForm.cs",
+              "RelativeDocumentMoniker": "laba3\\EditEventForm.cs",
+              "ToolTip": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\EditEventForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "laba3\\EditEventForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T20:07:04.212Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddEventForm.cs",
+              "DocumentMoniker": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\AddEventForm.cs",
+              "RelativeDocumentMoniker": "laba3\\AddEventForm.cs",
+              "ToolTip": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\AddEventForm.cs",
+              "RelativeToolTip": "laba3\\AddEventForm.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAiwIoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T18:33:08.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SearchForm.cs",
+              "DocumentMoniker": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\SearchForm.cs",
+              "RelativeDocumentMoniker": "laba3\\SearchForm.cs",
+              "ToolTip": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\SearchForm.cs",
+              "RelativeToolTip": "laba3\\SearchForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T18:35:47.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SeeCalendar.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\SeeCalendar.cs",
+              "RelativeDocumentMoniker": "laba3\\SeeCalendar.cs",
+              "ToolTip": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\SeeCalendar.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "laba3\\SeeCalendar.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T20:07:30.929Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SeeCalendar.cs",
+              "DocumentMoniker": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\SeeCalendar.cs",
+              "RelativeDocumentMoniker": "laba3\\SeeCalendar.cs",
+              "ToolTip": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\SeeCalendar.cs",
+              "RelativeToolTip": "laba3\\SeeCalendar.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAiwDYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T13:00:38.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataStore.cs",
+              "DocumentMoniker": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\DataStore.cs",
+              "RelativeDocumentMoniker": "laba3\\DataStore.cs",
+              "ToolTip": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\DataStore.cs",
+              "RelativeToolTip": "laba3\\DataStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T11:11:31.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\Program.cs",
+              "RelativeDocumentMoniker": "laba3\\Program.cs",
+              "ToolTip": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\Program.cs",
+              "RelativeToolTip": "laba3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:53:25.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SearchForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\SearchForm.cs",
+              "RelativeDocumentMoniker": "laba3\\SearchForm.cs",
+              "ToolTip": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\SearchForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "laba3\\SearchForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T20:07:23.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddEventForm.cs [Design]",
+              "DocumentMoniker": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\AddEventForm.cs",
+              "RelativeDocumentMoniker": "laba3\\AddEventForm.cs",
+              "ToolTip": "D:\\kurs3\\\u041E\u041E\u0420\\laba3\\laba3\\AddEventForm.cs [Design]",
+              "RelativeToolTip": "laba3\\AddEventForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T20:06:52.045Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 884,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

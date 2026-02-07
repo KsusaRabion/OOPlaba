@@ -1,0 +1,383 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba5.2\\laba5.2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba5.2\\laba5.2\\tetris\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\tetris\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba5.2\\laba5.2\\tetris\\cell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\tetris\\cell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba5.2\\laba5.2\\tetris\\supershapes\\ushape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\tetris\\supershapes\\ushape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba5.2\\laba5.2\\tetris\\supershapes\\plusshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\tetris\\supershapes\\plusshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba5.2\\laba5.2\\tetris\\supershapes\\pentalineshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\tetris\\supershapes\\pentalineshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba5.2\\laba5.2\\tetris\\normalshapes\\ishape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\tetris\\normalshapes\\ishape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba5.2\\laba5.2\\tetris\\factory\\supershapefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\tetris\\factory\\supershapefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba5.2\\laba5.2\\tetris\\factory\\shapefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\tetris\\factory\\shapefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba5.2\\laba5.2\\tetris\\factory\\randomshapefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\tetris\\factory\\randomshapefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba5.2\\laba5.2\\tetris\\factory\\normalshapefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\tetris\\factory\\normalshapefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba5.2\\laba5.2\\drawing\\gridrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\drawing\\gridrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba5.2\\laba5.2\\tetris\\normalshapes\\lshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\tetris\\normalshapes\\lshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba5.2\\laba5.2\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba5.2\\laba5.2\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba5.2\\laba5.2\\tetris\\normalshapes\\sshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\tetris\\normalshapes\\sshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba5.2\\laba5.2\\tetris\\normalshapes\\oshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\tetris\\normalshapes\\oshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba5.2\\laba5.2\\tetris\\normalshapes\\jshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\tetris\\normalshapes\\jshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba5.2\\laba5.2\\tetris\\normalshapes\\zshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\tetris\\normalshapes\\zshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba5.2\\laba5.2\\tetris\\normalshapes\\tshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\tetris\\normalshapes\\tshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{349FD49D-5975-4A9D-B147-AB2FD408EAC1}|laba5.2\\laba5.2.csproj|solutionrelative:laba5.2\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SuperShapeFactory.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\Factory\\SuperShapeFactory.cs",
+              "RelativeDocumentMoniker": "laba5.2\\Tetris\\Factory\\SuperShapeFactory.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\Factory\\SuperShapeFactory.cs",
+              "RelativeToolTip": "laba5.2\\Tetris\\Factory\\SuperShapeFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:50:31.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IShape.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\NormalShapes\\IShape.cs",
+              "RelativeDocumentMoniker": "laba5.2\\Tetris\\NormalShapes\\IShape.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\NormalShapes\\IShape.cs",
+              "RelativeToolTip": "laba5.2\\Tetris\\NormalShapes\\IShape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:48:40.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PentaLineShape.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\SuperShapes\\PentaLineShape.cs",
+              "RelativeDocumentMoniker": "laba5.2\\Tetris\\SuperShapes\\PentaLineShape.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\SuperShapes\\PentaLineShape.cs",
+              "RelativeToolTip": "laba5.2\\Tetris\\SuperShapes\\PentaLineShape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:49:51.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Program.cs",
+              "RelativeDocumentMoniker": "laba5.2\\Program.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Program.cs",
+              "RelativeToolTip": "laba5.2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:47:16.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ShapeFactory.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\Factory\\ShapeFactory.cs",
+              "RelativeDocumentMoniker": "laba5.2\\Tetris\\Factory\\ShapeFactory.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\Factory\\ShapeFactory.cs",
+              "RelativeToolTip": "laba5.2\\Tetris\\Factory\\ShapeFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:50:18.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RandomShapeFactory.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\Factory\\RandomShapeFactory.cs",
+              "RelativeDocumentMoniker": "laba5.2\\Tetris\\Factory\\RandomShapeFactory.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\Factory\\RandomShapeFactory.cs",
+              "RelativeToolTip": "laba5.2\\Tetris\\Factory\\RandomShapeFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:50:38.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlusShape.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\SuperShapes\\PlusShape.cs",
+              "RelativeDocumentMoniker": "laba5.2\\Tetris\\SuperShapes\\PlusShape.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\SuperShapes\\PlusShape.cs",
+              "RelativeToolTip": "laba5.2\\Tetris\\SuperShapes\\PlusShape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:49:57.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UShape.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\SuperShapes\\UShape.cs",
+              "RelativeDocumentMoniker": "laba5.2\\Tetris\\SuperShapes\\UShape.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\SuperShapes\\UShape.cs",
+              "RelativeToolTip": "laba5.2\\Tetris\\SuperShapes\\UShape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:50:02.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cell.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\Cell.cs",
+              "RelativeDocumentMoniker": "laba5.2\\Tetris\\Cell.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\Cell.cs",
+              "RelativeToolTip": "laba5.2\\Tetris\\Cell.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:47:52.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Shape.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\Shape.cs",
+              "RelativeDocumentMoniker": "laba5.2\\Tetris\\Shape.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\Shape.cs",
+              "RelativeToolTip": "laba5.2\\Tetris\\Shape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:48:01.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NormalShapeFactory.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\Factory\\NormalShapeFactory.cs",
+              "RelativeDocumentMoniker": "laba5.2\\Tetris\\Factory\\NormalShapeFactory.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\Factory\\NormalShapeFactory.cs",
+              "RelativeToolTip": "laba5.2\\Tetris\\Factory\\NormalShapeFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:50:25.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GridRenderer.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Drawing\\GridRenderer.cs",
+              "RelativeDocumentMoniker": "laba5.2\\Drawing\\GridRenderer.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Drawing\\GridRenderer.cs",
+              "RelativeToolTip": "laba5.2\\Drawing\\GridRenderer.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAADMAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:47:34.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LShape.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\NormalShapes\\LShape.cs",
+              "RelativeDocumentMoniker": "laba5.2\\Tetris\\NormalShapes\\LShape.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\NormalShapes\\LShape.cs",
+              "RelativeToolTip": "laba5.2\\Tetris\\NormalShapes\\LShape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:49:39.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\MainForm.cs",
+              "RelativeDocumentMoniker": "laba5.2\\MainForm.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\MainForm.cs",
+              "RelativeToolTip": "laba5.2\\MainForm.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAAwJYAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:51:18.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "laba5.2\\MainForm.Designer.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\MainForm.Designer.cs",
+              "RelativeToolTip": "laba5.2\\MainForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:51:35.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SShape.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\NormalShapes\\SShape.cs",
+              "RelativeDocumentMoniker": "laba5.2\\Tetris\\NormalShapes\\SShape.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\NormalShapes\\SShape.cs",
+              "RelativeToolTip": "laba5.2\\Tetris\\NormalShapes\\SShape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:49:09.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OShape.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\NormalShapes\\OShape.cs",
+              "RelativeDocumentMoniker": "laba5.2\\Tetris\\NormalShapes\\OShape.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\NormalShapes\\OShape.cs",
+              "RelativeToolTip": "laba5.2\\Tetris\\NormalShapes\\OShape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:48:45.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "JShape.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\NormalShapes\\JShape.cs",
+              "RelativeDocumentMoniker": "laba5.2\\Tetris\\NormalShapes\\JShape.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\NormalShapes\\JShape.cs",
+              "RelativeToolTip": "laba5.2\\Tetris\\NormalShapes\\JShape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:49:27.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ZShape.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\NormalShapes\\ZShape.cs",
+              "RelativeDocumentMoniker": "laba5.2\\Tetris\\NormalShapes\\ZShape.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\NormalShapes\\ZShape.cs",
+              "RelativeToolTip": "laba5.2\\Tetris\\NormalShapes\\ZShape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:49:14.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TShape.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\NormalShapes\\TShape.cs",
+              "RelativeDocumentMoniker": "laba5.2\\Tetris\\NormalShapes\\TShape.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\Tetris\\NormalShapes\\TShape.cs",
+              "RelativeToolTip": "laba5.2\\Tetris\\NormalShapes\\TShape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:49:02.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\MainForm.cs",
+              "RelativeDocumentMoniker": "laba5.2\\MainForm.cs",
+              "ToolTip": "D:\\kurs3\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\..\\\u041E\u041E\u0420\\laba5.2\\laba5.2\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:47:22.49Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 956,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

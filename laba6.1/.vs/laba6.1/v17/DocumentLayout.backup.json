@@ -1,0 +1,287 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{81499F47-15D8-4E18-A272-905BFB01FE7A}|laba6.1\\laba6.1.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba6.1\\laba6.1\\adapter\\itankadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81499F47-15D8-4E18-A272-905BFB01FE7A}|laba6.1\\laba6.1.csproj|solutionrelative:laba6.1\\adapter\\itankadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81499F47-15D8-4E18-A272-905BFB01FE7A}|laba6.1\\laba6.1.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba6.1\\laba6.1\\adapter\\gastank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81499F47-15D8-4E18-A272-905BFB01FE7A}|laba6.1\\laba6.1.csproj|solutionrelative:laba6.1\\adapter\\gastank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81499F47-15D8-4E18-A272-905BFB01FE7A}|laba6.1\\laba6.1.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba6.1\\laba6.1\\facade\\insurancecalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81499F47-15D8-4E18-A272-905BFB01FE7A}|laba6.1\\laba6.1.csproj|solutionrelative:laba6.1\\facade\\insurancecalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81499F47-15D8-4E18-A272-905BFB01FE7A}|laba6.1\\laba6.1.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba6.1\\laba6.1\\facade\\iproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81499F47-15D8-4E18-A272-905BFB01FE7A}|laba6.1\\laba6.1.csproj|solutionrelative:laba6.1\\facade\\iproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81499F47-15D8-4E18-A272-905BFB01FE7A}|laba6.1\\laba6.1.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba6.1\\laba6.1\\adapter\\classadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81499F47-15D8-4E18-A272-905BFB01FE7A}|laba6.1\\laba6.1.csproj|solutionrelative:laba6.1\\adapter\\classadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81499F47-15D8-4E18-A272-905BFB01FE7A}|laba6.1\\laba6.1.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba6.1\\laba6.1\\adapter\\objectadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81499F47-15D8-4E18-A272-905BFB01FE7A}|laba6.1\\laba6.1.csproj|solutionrelative:laba6.1\\adapter\\objectadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81499F47-15D8-4E18-A272-905BFB01FE7A}|laba6.1\\laba6.1.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba6.1\\laba6.1\\facade\\cottage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81499F47-15D8-4E18-A272-905BFB01FE7A}|laba6.1\\laba6.1.csproj|solutionrelative:laba6.1\\facade\\cottage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81499F47-15D8-4E18-A272-905BFB01FE7A}|laba6.1\\laba6.1.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba6.1\\laba6.1\\facade\\flat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81499F47-15D8-4E18-A272-905BFB01FE7A}|laba6.1\\laba6.1.csproj|solutionrelative:laba6.1\\facade\\flat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81499F47-15D8-4E18-A272-905BFB01FE7A}|laba6.1\\laba6.1.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba6.1\\laba6.1\\facade\\townhouse .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81499F47-15D8-4E18-A272-905BFB01FE7A}|laba6.1\\laba6.1.csproj|solutionrelative:laba6.1\\facade\\townhouse .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81499F47-15D8-4E18-A272-905BFB01FE7A}|laba6.1\\laba6.1.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba6.1\\laba6.1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81499F47-15D8-4E18-A272-905BFB01FE7A}|laba6.1\\laba6.1.csproj|solutionrelative:laba6.1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D62C8A2-6CF7-469F-8C79-768BB6252727}|laba6.2\\laba6.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba6.1\\laba6.2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D62C8A2-6CF7-469F-8C79-768BB6252727}|laba6.2\\laba6.2.csproj|solutionrelative:laba6.2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D62C8A2-6CF7-469F-8C79-768BB6252727}|laba6.2\\laba6.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba6.1\\laba6.2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D62C8A2-6CF7-469F-8C79-768BB6252727}|laba6.2\\laba6.2.csproj|solutionrelative:laba6.2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D62C8A2-6CF7-469F-8C79-768BB6252727}|laba6.2\\laba6.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba6.1\\laba6.2\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D62C8A2-6CF7-469F-8C79-768BB6252727}|laba6.2\\laba6.2.csproj|solutionrelative:laba6.2\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D62C8A2-6CF7-469F-8C79-768BB6252727}|laba6.2\\laba6.2.csproj|D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D62C8A2-6CF7-469F-8C79-768BB6252727}|laba6.2\\laba6.2.csproj|solutionrelative:laba6.2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D62C8A2-6CF7-469F-8C79-768BB6252727}|laba6.2\\laba6.2.csproj|d:\\kurs3\\5\u0441\u0435\u043C\\\u043E\u043E\u0440\\laba6.1\\laba6.2\\laba6.2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5D62C8A2-6CF7-469F-8C79-768BB6252727}|laba6.2\\laba6.2.csproj|solutionrelative:laba6.2\\laba6.2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GasTank.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.1\\Adapter\\GasTank.cs",
+              "RelativeDocumentMoniker": "laba6.1\\Adapter\\GasTank.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.1\\Adapter\\GasTank.cs",
+              "RelativeToolTip": "laba6.1\\Adapter\\GasTank.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T22:14:46.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ITankAdapter.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.1\\Adapter\\ITankAdapter.cs",
+              "RelativeDocumentMoniker": "laba6.1\\Adapter\\ITankAdapter.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.1\\Adapter\\ITankAdapter.cs",
+              "RelativeToolTip": "laba6.1\\Adapter\\ITankAdapter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T22:15:08.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ObjectAdapter.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.1\\Adapter\\ObjectAdapter.cs",
+              "RelativeDocumentMoniker": "laba6.1\\Adapter\\ObjectAdapter.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.1\\Adapter\\ObjectAdapter.cs",
+              "RelativeToolTip": "laba6.1\\Adapter\\ObjectAdapter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T22:14:24.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClassAdapter.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.1\\Adapter\\ClassAdapter.cs",
+              "RelativeDocumentMoniker": "laba6.1\\Adapter\\ClassAdapter.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.1\\Adapter\\ClassAdapter.cs",
+              "RelativeToolTip": "laba6.1\\Adapter\\ClassAdapter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T22:14:06.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IProperty.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.1\\Facade\\IProperty.cs",
+              "RelativeDocumentMoniker": "laba6.1\\Facade\\IProperty.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.1\\Facade\\IProperty.cs",
+              "RelativeToolTip": "laba6.1\\Facade\\IProperty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T22:25:30.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Cottage.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.1\\Facade\\Cottage.cs",
+              "RelativeDocumentMoniker": "laba6.1\\Facade\\Cottage.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.1\\Facade\\Cottage.cs",
+              "RelativeToolTip": "laba6.1\\Facade\\Cottage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T22:26:14.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InsuranceCalculator.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.1\\Facade\\InsuranceCalculator.cs",
+              "RelativeDocumentMoniker": "laba6.1\\Facade\\InsuranceCalculator.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.1\\Facade\\InsuranceCalculator.cs",
+              "RelativeToolTip": "laba6.1\\Facade\\InsuranceCalculator.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwBMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T22:26:27.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Flat.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.1\\Facade\\Flat.cs",
+              "RelativeDocumentMoniker": "laba6.1\\Facade\\Flat.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.1\\Facade\\Flat.cs",
+              "RelativeToolTip": "laba6.1\\Facade\\Flat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T22:25:45.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Townhouse .cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.1\\Facade\\Townhouse .cs",
+              "RelativeDocumentMoniker": "laba6.1\\Facade\\Townhouse .cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.1\\Facade\\Townhouse .cs",
+              "RelativeToolTip": "laba6.1\\Facade\\Townhouse .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T22:26:02.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.1\\Program.cs",
+              "RelativeDocumentMoniker": "laba6.1\\Program.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.1\\Program.cs",
+              "RelativeToolTip": "laba6.1\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T22:13:25.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.2\\Form1.cs",
+              "RelativeDocumentMoniker": "laba6.2\\Form1.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.2\\Form1.cs",
+              "RelativeToolTip": "laba6.2\\Form1.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T22:53:47.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.2\\Program.cs",
+              "RelativeDocumentMoniker": "laba6.2\\Program.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.2\\Program.cs",
+              "RelativeToolTip": "laba6.2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T22:32:59.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.2\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "laba6.2\\Form1.Designer.cs",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.2\\Form1.Designer.cs",
+              "RelativeToolTip": "laba6.2\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T22:54:36.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "laba6.2.csproj",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.2\\laba6.2.csproj",
+              "RelativeDocumentMoniker": "laba6.2\\laba6.2.csproj",
+              "ToolTip": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.2\\laba6.2.csproj",
+              "RelativeToolTip": "laba6.2\\laba6.2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-13T22:34:20.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\kurs3\\5\u0441\u0435\u043C\\\u041E\u041E\u0420\\laba6.1\\laba6.2\\Form1.cs",
+              "RelativeDocumentMoniker": "laba6.2\\Form1.cs",
+              "ToolTip": "D:\\kurs3\\\u041E\u041E\u0420\\laba6.1\\laba6.2\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\..\\\u041E\u041E\u0420\\laba6.1\\laba6.2\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T22:53:27.632Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 956,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

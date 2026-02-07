@@ -1,0 +1,14 @@
+[
+  {
+    "Username": "dew",
+    "Password": "dew",
+    "IsAdmin": true,
+    "CalendarEvents": []
+  },
+  {
+    "Username": "pig",
+    "Password": "123",
+    "IsAdmin": false,
+    "CalendarEvents": []
+  }
+]

@@ -1,0 +1,17 @@
+D:\kurs3\ООР\laba5\laba5\obj\Debug\net8.0-windows\laba5.Form1.resources
+D:\kurs3\ООР\laba5\laba5\obj\Debug\net8.0-windows\laba5.MainForm.resources
+D:\kurs3\ООР\laba5\laba5\obj\Debug\net8.0-windows\laba5.csproj.GenerateResource.cache
+D:\kurs3\ООР\laba5\laba5\obj\Debug\net8.0-windows\laba5.GeneratedMSBuildEditorConfig.editorconfig
+D:\kurs3\ООР\laba5\laba5\obj\Debug\net8.0-windows\laba5.AssemblyInfoInputs.cache
+D:\kurs3\ООР\laba5\laba5\obj\Debug\net8.0-windows\laba5.AssemblyInfo.cs
+D:\kurs3\ООР\laba5\laba5\obj\Debug\net8.0-windows\laba5.csproj.CoreCompileInputs.cache
+D:\kurs3\ООР\laba5\laba5\bin\Debug\net8.0-windows\laba5.exe
+D:\kurs3\ООР\laba5\laba5\bin\Debug\net8.0-windows\laba5.deps.json
+D:\kurs3\ООР\laba5\laba5\bin\Debug\net8.0-windows\laba5.runtimeconfig.json
+D:\kurs3\ООР\laba5\laba5\bin\Debug\net8.0-windows\laba5.dll
+D:\kurs3\ООР\laba5\laba5\bin\Debug\net8.0-windows\laba5.pdb
+D:\kurs3\ООР\laba5\laba5\obj\Debug\net8.0-windows\laba5.dll
+D:\kurs3\ООР\laba5\laba5\obj\Debug\net8.0-windows\refint\laba5.dll
+D:\kurs3\ООР\laba5\laba5\obj\Debug\net8.0-windows\laba5.pdb
+D:\kurs3\ООР\laba5\laba5\obj\Debug\net8.0-windows\laba5.genruntimeconfig.cache
+D:\kurs3\ООР\laba5\laba5\obj\Debug\net8.0-windows\ref\laba5.dll
